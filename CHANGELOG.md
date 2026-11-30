@@ -3,6 +3,55 @@
 All notable changes to ElBee Player are listed here, newest first. Earlier releases are described on the
 [GitHub releases page](https://github.com/ElBeeHQ/ElBeePlayer/releases).
 
+## v0.50.3: Home straight away (30 November 2026)
+
+ElBee Player shows Home almost as soon as it opens, Home gains a two-hour timeline of your channels, and Ambient Glow fades out softly.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Improved: with a playlist set to sign in at launch, Home shows in well under a second, even with a very large library
+- New: Tonight, a row on Home with what's on your channels now and in the next two hours
+- New: Open at Login, and Help › Copy Diagnostics Summary
+- New: search inside Movies and Series
+- New: Help › Keyboard Shortcuts lists every shortcut
+- Fixed: the app could stop responding when a channel failed to open
+- Improved: Ambient Glow has no hard edges
+- Fixed: On Now showed channels in languages you hadn't chosen
+
+### New
+
+- **Tonight:** a row on Home (called Today until 5 in the afternoon) with your channels on a two-hour timeline. Click a programme that's on to watch it, or a later one to be reminded of it. It can be moved or switched off in Settings › Appearance › Home.
+- **Open at Login:** in Settings › General › Startup. It's off until you turn it on, and macOS lists it in Login Items like any other app.
+- **Copy Diagnostics Summary:** in the Help menu, for when you ask for help. It shows the app's and your Mac's versions, the kind of playlist, how many channels and titles it has and the kinds of recent problems, and never an address, name or password. You see all of it before anything is copied.
+- **Search inside Movies and Series:** searching from either page starts with that page's titles, and All is one click away. ⌘F works as before.
+- **Show Inspector:** View › Show Inspector (⌥⌘I) shows or hides Live TV's and the TV Guide's inspector.
+- **Keyboard Shortcuts:** in the Help menu, a window with every shortcut, grouped by menu, that you can search.
+
+### Improved
+
+- **Updates:** with automatic checks on, ElBee Player also looks for an update as it opens, at most once an hour.
+- **Auto-Record:** a guide that has just been loaded is looked through for your rules straight away, rather than a few minutes later.
+- **A paused channel:** if your account's other streams have taken its place by the time you press Play, the message says so and what to stop.
+- **The tour:** its last card no longer offers Skip.
+- **Opening the app:** Home's banner and newest titles from last time show at once while your library is read behind them, and the library itself is ready in about half the time. If opening your saved sign-ins or connecting takes a moment, the window says which, with the logo, instead of a grey page.
+- **Ambient Glow:** the light fades out on every side instead of stopping at a straight line, and comes up and goes gently as a channel starts and stops. In Live TV and the TV Guide that's round the inspector's picture, within its own column, as one even halo.
+- **Preferred Country:** Home changes as soon as you change it, and Sport On Now puts your own country's sports channels first, after your favourites.
+- **Setting up a playlist:** you're asked which languages to show when a playlist has two or more.
+
+### Fixed
+
+- **A channel that won't open:** the app could stop responding for good while it tried the channel's other addresses. It no longer does.
+- **Playing a channel as the app opens:** the app could freeze at full processor use as Live TV's inspector came back. It no longer does.
+- **TV Guide now line:** the red line stopped well above the Now Playing bar; it now reaches the bar.
+- **Multi-View:** a channel that played from its second address could keep "Couldn’t open this channel" over it.
+- **VoiceOver:** the inspector no longer offers Play for the artwork behind a playing picture. A hidden Find button is no longer read out in the main window, Settings and Keyboard Shortcuts.
+- **On Now:** it shows only channels that All Channels would: none from a hidden category or in a language you left out. Your favourites always stay.
+- **Opening a channel:** going to Live TV while the library was still opening after signing in, then playing a channel, could freeze or close the app.
+- **The window's size:** after signing in, the window could open at the welcome window's size instead of its own.
+- **Notices:** an invitation to test the Android app no longer shows on the Mac, where it's no use.
+
 ## v0.50.2: A calmer launch (27 November 2026)
 
 ElBee Player opens straight into your library at its own size, with one quiet loading state, and Live TV's inspector is back.
