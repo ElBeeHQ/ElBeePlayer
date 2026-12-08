@@ -3,6 +3,47 @@
 All notable changes to ElBee Player are listed here, newest first. Earlier releases are described on the
 [GitHub releases page](https://github.com/ElBeeHQ/ElBeePlayer/releases).
 
+## v0.51.0: Sport on Home (8 December 2026)
+
+Home's Tonight row becomes a sport row: the matches on your channels now and later today, one card a match. A new Fixtures page shows the week ahead, and Up Later shows what's starting soon on your favourite channels.
+
+Your settings and playlists are all kept: none was renamed or reset. If you had moved or hidden Tonight, the sport row keeps its place.
+
+### In short
+
+- New: the sport row on Home, with one card for each match and every channel showing it under Watch On
+- New: Fixtures, today and the next 7 days of matches by sport and competition
+- New: Up Later, what starts in the next 3 hours on your favourite channels
+- New: a bee in the TV: the app icon, the menu bar icon and the logo in the app
+- Improved: On Now lists each channel once and plays the best version your Mac plays smoothly
+- Improved: reminders say how soon a programme starts and have a Watch button
+- Improved: Home, Live TV and the TV Guide do less work as you move between them
+- Removed: Your Year in ElBee
+
+### New
+
+- **Sport row:** Tonight on Home is now a row of matches from your channels' guides, on now and later today, named for the part of the day most of them fall in. Each match has one card, with your country's games first, then what's on now, then the rest by start time. Click a match that's on to watch it, or one to come to be reminded of it. Watch On, on the card's quality badge and in its menu, lists every channel showing the match. On Now and Sport On Now leave out the channels the row already shows. It's called Sport Today in Settings › Appearance › Home, where it can be moved or switched off.
+- **Fixtures:** See All on the sport row, or View › Go To › Fixtures, opens today and the next 7 days of matches, by sport and competition. Matches on now play, later ones can be reminded of, and Watch On works as on the row. Back returns to where you were.
+- **Up Later:** a row on Home after Favourite Channels, with what starts in the next 3 hours on your favourite channels. Click a programme to be reminded of it. It hides when there's nothing, and can be moved or switched off in Settings › Appearance › Home.
+- **Learnt teams:** the row remembers the teams in matches you watch or set a reminder for, on this Mac only, and uses them to choose between otherwise equal matches. Settings › Live TV › Sport › Clear Learnt Teams forgets them.
+
+### Improved
+
+- **App icon:** the TV's antennae curve up and out like a bee's feelers, with the same amber tips, and two faint stripes cross the screen behind the play mark. The icon is redrawn for every size, from the Dock and Finder down to the smallest list view, and the About window and the installer window show it.
+- **Menu bar icon and logo:** the menu bar's outline TV has the same feelers, without the stripes, so it stays clear in Light and Dark. The welcome window, the opening screen, What's New and the playlist menu's badge use the new mark.
+- **On Now:** each channel shows once. Its HD, 4K and backup versions are under Watch On, and the sharpest version your Mac plays smoothly plays first: 4K only with a 4K display, hardware decoding and a Maximum Stream Quality or Data Saver setting that allows it.
+- **Reminders:** a reminder's notification names the programme, says how soon it starts and on which channel, and has a Watch button, which also works when ElBee Player isn't open.
+- **Kick-off times:** where a guide's times are consistently out by a whole or half hour, the matches' own written kick-off times put the sport row right, without changing the TV Guide. A guide whose matches all fall in the small hours is left out of the row rather than shown at the wrong time. Nothing changes while Guide Time Offset is set.
+- **Moving between pages:** Home keeps Recommended for You between visits while nothing it depends on has changed, Live TV keeps the rows of the last few categories you opened, and the TV Guide's Category menu no longer does work on every frame while the sidebar slides.
+
+### Fixed
+
+- A kick-off written with a named time zone (such as GMT or EST) is read at that zone's offset all year, not an hour out in summer.
+
+### Removed
+
+- **Your Year in ElBee:** its window, its card on Home and its place in Settings › Appearance › Home are gone, and the viewing time it had counted on this Mac is deleted. Forget Viewing History still clears your watch history, watched marks and learnt teams. Backups made by earlier versions still restore; the counted time in them is skipped.
+
 ## v0.50.3: Home straight away (30 November 2026)
 
 ElBee Player shows Home almost as soon as it opens, Home gains a two-hour timeline of your channels, and Ambient Glow fades out softly.
