@@ -3,6 +3,32 @@
 All notable changes to ElBee Player are listed here, newest first. Earlier releases are described on the
 [GitHub releases page](https://github.com/ElBeeHQ/ElBeePlayer/releases).
 
+## v0.51.1: Yours first (13 December 2026)
+
+Home keeps to the country and languages you chose, films open in your language, and sending a playlist between devices works with a VPN on.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- Fixed: sending and receiving a playlist works while a VPN is on
+- Fixed: On Now and the sport row no longer show other countries' channels
+- Fixed: matches played days ago no longer show as live
+- Fixed: the tour comes back after you choose your country
+- Improved: films with several languages open in yours
+
+### Improved
+
+- **Audio Language:** left at Stream Default, a film or channel with several sound tracks now plays the one in your Preferred Country's language, then one in a language you show content in, and otherwise the stream's own. A language you set in Settings › Playback › Audio is still the only one asked for, and you can still switch while watching.
+
+### Fixed
+
+- **Playlists with a VPN on:** Send to Another Device and Add from Your Phone now use your Wi-Fi or Ethernet directly while a VPN is on, as long as the VPN allows local network access. If the other device still can't be reached, the window says what to change in the VPN's settings.
+- **On Now:** it shows your favourite and recently watched channels, then channels from your Preferred Country and the languages you show content in, a few from each category. A channel marked for another country is left out, even inside one of your own categories.
+- **Sport row, Fixtures and Sport On Now:** they no longer read channels marked for another country, unless one is a favourite or you watched it recently.
+- **Old matches:** some providers leave a finished match in a channel's name and guide for weeks, and it showed as live every day. A match repeated all day, or one dated another day, is now left out.
+- **The tour:** Preferred Country now opens the list of countries over the main window, not Settings, and the tour carries on with its next card afterwards. It also comes back after Add from Your Phone.
+
 ## v0.51.0: Sport on Home (8 December 2026)
 
 Home's Tonight row becomes a sport row: the matches on your channels now and later today, one card a match. A new Fixtures page shows the week ahead, and Up Later shows what's starting soon on your favourite channels.
