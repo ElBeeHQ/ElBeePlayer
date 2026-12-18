@@ -96,7 +96,7 @@ It's free for personal use, with no account, no adverts and no tracking.
       <h3>Around your home</h3>
       <ul>
         <li>Add from Your Phone: scan a code with ElBee Player for Android and the playlist arrives, encrypted, with no typing.</li>
-        <li>Send to Another Device…: send a playlist to your TV or another Mac in the same way.</li>
+        <li>Send to Another Device…: send a playlist to your TV or another Mac in the same way, with your settings if you like.</li>
         <li>Cast to the TVs and speakers on your network.</li>
         <li>A floating video window that stays on top while you work.</li>
         <li>Back Up Settings…: keep your playlists, favourites and settings in one file, with your sign-in protected by a passphrase, and restore them on another Mac.</li>

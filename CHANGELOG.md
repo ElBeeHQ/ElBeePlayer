@@ -3,6 +3,38 @@
 All notable changes to ElBee Player are listed here, newest first. Earlier releases are described on the
 [GitHub releases page](https://github.com/ElBeeHQ/ElBeePlayer/releases).
 
+## v0.52.0: Settings that travel (18 December 2026)
+
+Sending a playlist to another device can take your settings with it, a new playlist asks for its country and languages in one step, and catch-up plays the programme you picked whatever your provider's clock says.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: Include My Settings when you send a playlist, and a second question on the device that receives it
+- New: one window for a new playlist's country and languages
+- New: Only English (or your Mac's language) in Show Content In
+- Fixed: catch-up plays the programme you picked, whatever your provider's clock
+- Fixed: guide times written in any time zone form, and when your Mac's time zone changes
+- Fixed: the Now Playing bar says when a channel can't play
+- Fixed: Multi-View plays at your volume
+
+### New
+
+- **Include My Settings:** Send to Another Device has a switch that sends your Preferred Country, Show Content In, how names and categories are tidied, Guide Time Offset, the guide's refresh, Network Buffer, subtitle and audio languages, subtitle size, Skip Interval, Autoplay Next Episode and Home's sections with the playlist. It's on until you turn it off, and your choice is remembered. Your Parental Controls, look, favourites and history never leave this Mac.
+- **Also use the settings?** When a playlist you receive comes with settings, Add from Your Phone lists what would change and asks whether to use them. Use These Settings applies them; Keep This Device's (or Esc) changes nothing. A value this Mac doesn't have, or one out of range, is left out or brought into range.
+- **A new playlist's country and languages:** adding a playlist now asks for its Preferred Country and the languages to show in one window. Choosing a country ticks its languages, until you tick some yourself. Skip leaves everything showing.
+- **Only English:** Show Content In, in Settings › Playlists and in the new playlist's window, has a button that unticks every language but your Mac's, or English when the playlist doesn't have your Mac's language.
+
+### Fixed
+
+- **Catch-up:** a programme from a channel's archive now plays from its own start whatever clock your provider's server keeps, read from the server and its guide each time you sign in. If you set Guide Time Offset only to make catch-up line up, set it back to None.
+- **Guide times:** guides written with a time zone in any of its usual forms (+0100, +01:00, +01, after UTC or GMT) are read right, and a programme with an impossible zone is left out rather than moved. When your Mac's time zone changes with the app open, the TV Guide, Home and reminders move to the new zone straight away.
+- **A failed channel under the bar:** the Now Playing bar says "Can't Play This Channel" where its progress line was, and VoiceOver reads it. In Now Playing, the message and its Try Again button stay above the player's controls, however short the picture.
+- **Multi-View:** each picture plays at the app's volume and follows it, instead of at full volume, and Clear All no longer lets another picture's sound out for a moment.
+- **After a forced quit:** Multi-View and the app's other windows no longer come back on their own without the main window.
+- **Between streams:** leaving a muted preview for another channel, and the sleep timer closing the video, no longer let a moment of sound out.
+
 ## v0.51.1: Yours first (13 December 2026)
 
 Home keeps to the country and languages you chose, films open in your language, and sending a playlist between devices works with a VPN on.
