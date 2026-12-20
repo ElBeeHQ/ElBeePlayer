@@ -3,6 +3,44 @@
 All notable changes to ElBee Player are listed here, newest first. Earlier releases are described on the
 [GitHub releases page](https://github.com/ElBeeHQ/ElBeePlayer/releases).
 
+## v0.53.0: Matches with their sides (20 December 2026)
+
+Matches that a guide titles by initials or in its sub-title now show with their sides, and repeats and old finals are kept out of the match lists. The TV Guide can show only Films or Sport. Home and Catch-Up scroll more smoothly, and so does the sidebar as it opens and closes.
+
+Your settings and playlists are all kept: none was renamed or reset.
+
+### In short
+
+- New: Films and Sport in the TV Guide's Show menu
+- Fixed: a live match your guide titles only by its competition's name or initials now takes its sides from the programme's description, or shows the competition when the sides aren't certain; with an XMLTV guide, a match named only in the sub-title gets a card too
+- Fixed: repeats, highlights and past-year matches no longer listed as fixtures, and XMLTV-tagged repeats left out unless live; sport cards use the slot's real length
+- Fixed: "9pm" and "4PM" no longer left in team names; "Next" and "EVENT 04" no longer read as competitions
+- Improved: Home and Catch-Up scroll more smoothly
+- Improved: the sidebar opens and closes more smoothly, most of all on Catch-Up with something playing
+- Fixed: Catch-Up's first rows could stay on Loading when the app opened on that page
+- Fixed: Search › Programmes says "Loading guides…" until guides arrive, then lists them
+- Fixed: the first-run tour no longer asks for your country when set-up already has
+- Fixed: adding your first playlist from your phone no longer opens Add from Your Phone again, and the question about using your phone's settings is no longer skipped
+- Fixed: a country row's name is clickable, and the failed-channel message reads in Light over a bright picture
+
+### New
+
+- **Films and Sport in the TV Guide:** the Show menu in the Category menu has Film Channels Only and Sport Channels Only. They go by the names of the channel and its category, not by the programme on now, since providers' guides carry no genre. The button says "· Films" or "· Sport" while one narrows the list, and when nothing matches, Show All Channels in Category brings the list back.
+
+### Fixed
+
+- **Match sides:** a live match that your guide titles only by its competition's name or initials now takes its sides from the programme's description, or shows the competition when the sides aren't certain. With an XMLTV guide, a match named only in the sub-title gets a card too.
+- **Repeats and old finals:** matches that the title or description says are repeats, highlights or from a past year are left out, and so are entries an XMLTV guide tags as repeats, unless they say they are live. A slot too short or too long for its sport gives way to a full-length airing of the same match, and sport cards use the slot's real length.
+- **First playlist from your phone:** the welcome now waits until the Add from Your Phone sheet is closed before it opens your library. Before, the sheet came back with a new code when set-up closed, and "Also use the settings from …?" was lost.
+- **Tour and country:** the first-run tour leaves out its Preferred Country card once set-up has asked for your country or one is set. Help ▸ ElBee Player Tour still shows it where your playlist has more than one country.
+- **Names and times:** "9pm" and "4PM" are no longer left in a team's name, and "Next" and "EVENT 04" are no longer read as competitions.
+- **Scrolling Home and Catch-Up:** far fewer dropped frames. The time, Catch-Up and Watch On badges on cards are now a plain dark badge instead of glass, and Catch-Up's cards no longer react to a pointer they pass under while the page moves.
+- **Opening and closing the sidebar:** smoother, most of all on Catch-Up with something playing, where the Now Playing bar is no longer rebuilt at every step. The page is now held still while the sidebar moves on every launch; before, on some launches it wasn't.
+- **Catch-Up's rows:** with a slow provider, the first rows could stay on Loading when the app opened on Catch-Up. They now fill in.
+- **Search › Programmes:** guides that arrive after you search, such as the saved guide at launch, are searched as they come, keeping the list, the scope and your place. "Loading guides…" shows in place of No Results until they arrive.
+- **Country rows:** a country's name answers a click, not only its circle, and the list is one Tab stop with Up and Down, and reads as a radio group to VoiceOver.
+- **A failed channel in Light:** the failed-channel message is readable over a bright picture.
+
 ## v0.52.0: Settings that travel (18 December 2026)
 
 Sending a playlist to another device can take your settings with it, a new playlist asks for its country and languages in one step, and catch-up plays the programme you picked whatever your provider's clock says.
